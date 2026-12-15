@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sketches": {
+    "channels": {"target": "chop", "entry": "builtin-examples/CHOP/channels.ts", "outputs": ["value", "ticks"]},
+    "background": {"target": "top", "entry": "builtin-examples/TOP/background.ts"}
+  },
+  "shaderDirs": ["builtin-examples"]
+}
